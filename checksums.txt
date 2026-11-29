@@ -1,4 +1,4 @@
-9c62e3c5197a20fc6f8a47901f170c38e5cbe4d5f0fbb98ad71db73307b2c8ea   aws-key-guard_0.4.6_darwin_amd64.zip
-d478e257446abde9f56965b165635fb956696b82371b9e3daf85f57e4c3366aa   aws-key-guard_0.4.6_darwin_arm64.zip
-74b5e9f6c795efadcad4571f3d5a325f6cab4eb4a7826516bab2ff347f9cf9d6   aws-key-guard_0.4.6_linux_amd64.zip
-5d224f9510f1a14811b027614eda845f56cf47dfc069c5668011abc9dbda01dd   aws-key-guard_0.4.6_linux_arm64.zip
+60463d3f2ffe4415b5e62cf2fb5da77df9cd1403eedf9cd295aed927c4fd8266   aws-key-guard_0.4.7_darwin_amd64.zip
+37e9f1d4e3096757ca8e29b904b46d546f2b2b91b9aa38be98a70c4fb6c058fa   aws-key-guard_0.4.7_darwin_arm64.zip
+e91cdfc1f8dda1ddf15f8d4eb23de09161063342632cfba1b32f1a799e336fda   aws-key-guard_0.4.7_linux_amd64.zip
+1ba0647139dc4d765507fe59164d2e3a54a32acf98501550fa64ef98a6b88e6d   aws-key-guard_0.4.7_linux_arm64.zip
