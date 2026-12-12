@@ -6,7 +6,7 @@
       "name": "AWS Key Guard",
       "description": "Adaptive AIMD per-key RPM rate limiter ('Too much usage'), passive invalid security token disabler, and auto-retry with 2-failures-then-switch-key orchestrator for AWS Bedrock / OpenAI-compatible pools.",
       "author": "q3cc",
-      "version": "0.4.7",
+      "version": "0.4.9",
       "repository": "https://github.com/q3cc/cpa-aws-key-guard",
       "tags": [
         "aws",
@@ -30,30 +30,30 @@
           {
             "goos": "linux",
             "goarch": "amd64",
-            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.7/aws-key-guard_0.4.7_linux_amd64.zip",
-            "sha256": "e91cdfc1f8dda1ddf15f8d4eb23de09161063342632cfba1b32f1a799e336fda",
-            "size": 3266742
+            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.9/aws-key-guard_0.4.9_linux_amd64.zip",
+            "sha256": "05df26b3a9ca8d73a41aca2d1ae78db11b0b748e15dafb48a624fc3f789f347a",
+            "size": 3280600
           },
           {
             "goos": "linux",
             "goarch": "arm64",
-            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.7/aws-key-guard_0.4.7_linux_arm64.zip",
-            "sha256": "1ba0647139dc4d765507fe59164d2e3a54a32acf98501550fa64ef98a6b88e6d",
-            "size": 3003112
+            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.9/aws-key-guard_0.4.9_linux_arm64.zip",
+            "sha256": "ca61c954c0b563b788509009a5b78fe1294d9f4eca20b6dfd18109edca50e13e",
+            "size": 3015340
           },
           {
             "goos": "darwin",
             "goarch": "arm64",
-            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.7/aws-key-guard_0.4.7_darwin_arm64.zip",
-            "sha256": "37e9f1d4e3096757ca8e29b904b46d546f2b2b91b9aa38be98a70c4fb6c058fa",
-            "size": 2793563
+            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.9/aws-key-guard_0.4.9_darwin_arm64.zip",
+            "sha256": "cc7b34880609b2bb871089b32fab86e6484ff847a84ba1766bd2b84e72ee84f7",
+            "size": 2804347
           },
           {
             "goos": "darwin",
             "goarch": "amd64",
-            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.7/aws-key-guard_0.4.7_darwin_amd64.zip",
-            "sha256": "60463d3f2ffe4415b5e62cf2fb5da77df9cd1403eedf9cd295aed927c4fd8266",
-            "size": 3041387
+            "url": "https://github.com/q3cc/cpa-aws-key-guard/releases/download/v0.4.9/aws-key-guard_0.4.9_darwin_amd64.zip",
+            "sha256": "9eca4b949d981ea2e9992e1fb7f2b957f619c53ac4287d170fcc5a6ab459a796",
+            "size": 3054233
           }
         ]
       }
